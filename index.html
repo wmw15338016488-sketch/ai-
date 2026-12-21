@@ -58,7 +58,10 @@
   .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 18px; }
 
   .logo { display: flex; align-items: center; gap: 11px; }
-  .logo-img { width: 44px; height: auto; }
+  .logo-img { width: 46px; height: auto; }
+  .logo-chip { background: #fff; border-radius: 12px; padding: 9px 11px; display: inline-flex; }
+  .logo-chip img { width: 172px; height: auto; }
+  .brand-logo { width: 100%; max-width: 208px; height: auto; margin: 0 0 20px; }
   .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
   .logo-name { font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
   .logo-sub { font-size: 10.5px; color: var(--ink-3); letter-spacing: 0.1em; }
@@ -441,7 +444,7 @@
   <div class="wrap">
     <nav class="nav" id="nav">
       <a class="logo" href="#top">
-        <img class="logo-img" src="assets/logo.png" alt="伟华玩具标志" width="44" height="33" />
+        <img class="logo-img" src="assets/logo-mark.png" alt="伟华玩具标志" width="46" height="39" />
         <span class="logo-text">
           <span class="logo-name">伟华玩具</span>
           <span class="logo-sub">毛绒玩具定制工厂</span>
@@ -795,6 +798,7 @@
       </div>
 
       <div class="panel reveal">
+        <img class="brand-logo" src="assets/logo-full.png" alt="伟华毛绒玩具 WEIHUA PLUSH TOYS" width="1474" height="1166" loading="lazy" />
         <div class="panel-title">工厂档案</div>
         <div class="spec">
           <div class="spec-row"><span>工厂名称</span><b>东莞市茶山伟华玩具商贸</b></div>
@@ -881,10 +885,8 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="logo" href="#top">
-          <img class="logo-img" src="assets/logo.png" alt="伟华玩具标志" width="44" height="33" />
-          <span class="logo-text">
-            <span class="logo-name">伟华玩具</span>
-            <span class="logo-sub">毛绒玩具定制工厂</span>
+          <span class="logo-chip">
+            <img src="assets/logo-full.png" alt="伟华毛绒玩具 WEIHUA PLUSH TOYS" width="1474" height="1166" />
           </span>
         </a>
         <p>东莞市茶山伟华玩具商贸 · 30 年毛绒玩具行业经验，25 年专注设计，50 人自有工厂，承接打样、定制与代工。</p>
