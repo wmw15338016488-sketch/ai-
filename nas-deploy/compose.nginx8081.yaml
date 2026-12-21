@@ -1,0 +1,12 @@
+services:
+  website:
+    image: nginx:1.27-alpine
+    container_name: weihua-nginx-8081
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - weihua-nginx-html:/usr/share/nginx/html
+
+volumes:
+  weihua-nginx-html:

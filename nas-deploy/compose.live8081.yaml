@@ -1,0 +1,17 @@
+services:
+  website:
+    image: nginx:1.27-alpine
+    container_name: weihua-live-8081
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - weihua-live-html:/usr/share/nginx/html
+    entrypoint:
+      - /bin/sh
+      - -c
+    command:
+      - "wget -qO /tmp/weihua-site.tgz https://weihua-toys.traesite.cn/assets/weihua-site.tgz && tar -xzf /tmp/weihua-site.tgz -C /usr/share/nginx/html && exec nginx -g 'daemon off;'"
+
+volumes:
+  weihua-live-html:
