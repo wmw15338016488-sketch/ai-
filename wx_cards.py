@@ -2,6 +2,7 @@
 """按网站资料生成三张微信图片：头像、朋友圈推广图、竖版名片。"""
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import qrcode
 
 LOGO_SRC = '/workspace/.uploads/82cdfac4-d036-413f-aaf9-1a6c2deb3852_image.png'
 OUT = '/workspace/wechat-images'
@@ -21,6 +22,20 @@ INK2 = (77, 104, 113)
 INK3 = (124, 148, 156)
 BG = (244, 250, 251)
 WHITE = (255, 255, 255)
+LINE = (214, 230, 234)
+
+
+def make_qr(data, target_px):
+    """生成整数倍模块尺寸的二维码，避免缩放模糊影响识别。"""
+    probe = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=1, border=4)
+    probe.add_data(data)
+    probe.make(fit=True)
+    total = probe.modules_count + 8
+    k = max(4, target_px // total)
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=k, border=4)
+    q.add_data(data)
+    q.make(fit=True)
+    return q.make_image(fill_color='#16323a', back_color='white').convert('RGB')
 
 
 def font(size, bold=True):
@@ -206,18 +221,28 @@ def namecard():
         ('服务', '毛绒玩具来图打样 / 来样复刻 / 贴牌代工', 30, GREEN),
         ('地址', '广东省东莞市茶山镇南社村筋蒲路五巷三号之三', 26, AQUA),
     ]
-    y = 762
+    y = 734
     for label, value, size, bar_color in rows:
-        d.rounded_rectangle([112, y + 8, 120, y + 60], radius=4, fill=bar_color)
-        draw_main_text(d, (142, y + 16), label, font(24, False), INK3, tracking=4)
+        d.rounded_rectangle([112, y + 8, 120, y + 58], radius=4, fill=bar_color)
+        draw_main_text(d, (142, y + 15), label, font(24, False), INK3, tracking=4)
         draw_main_text(d, (234, y), value, font(size), INK, tracking=0)
-        y += 94
+        y += 88
 
-    # 底部理念条
-    band = [112, H - 282, W - 112, H - 140]
+    # 底部：左侧理念 + 右侧电子名片二维码
+    card_url = 'https://weihua-toys.traesite.cn/card.html'
+    band = [112, 1056, 640, 1320]
     d.rounded_rectangle(band, radius=24, fill=(237, 246, 248))
-    draw_main_text(d, (W / 2, band[1] + 22), '五 心 缝 制', font(40), GOLD_D, tracking=8, anchor='ct')
-    draw_main_text(d, (W / 2, band[1] + 82), '用心 · 诚心 · 细心 · 耐心 · 爱心，父母放心、孩子开心', font(26, False), INK2, tracking=1, anchor='ct')
+    draw_main_text(d, (band[0] + 34, band[1] + 50), '五心缝制', font(30), GOLD_D, tracking=6)
+    d.rounded_rectangle([band[0] + 36, band[1] + 102, band[0] + 92, band[1] + 108], radius=3, fill=GOLD)
+    draw_main_text(d, (band[0] + 34, band[1] + 128), '用心 诚心 细心 耐心 爱心', font(22, False), INK2, tracking=2)
+    draw_main_text(d, (band[0] + 34, band[1] + 172), '父母放心、孩子开心', font(22, False), INK2, tracking=2)
+
+    qbox = [668, 1056, W - 112, 1320]
+    d.rounded_rectangle(qbox, radius=24, outline=LINE, width=2, fill=WHITE)
+
+    qr = make_qr(card_url, 215)
+    img.paste(qr, (int((qbox[0] + qbox[2]) / 2 - qr.width / 2), qbox[1] + 18))
+    draw_main_text(d, ((qbox[0] + qbox[2]) / 2, qbox[3] - 44), '扫码看电子名片', font(20, False), INK2, tracking=1, anchor='ct')
 
     img.save(f'{OUT}/03-竖版名片卡.png', optimize=True)
 
