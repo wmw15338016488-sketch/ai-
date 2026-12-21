@@ -1,0 +1,22 @@
+services:
+  website:
+    image: alpine:3.21
+    container_name: weihua-website
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - weihua-html:/srv
+    command:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        if [ ! -f /srv/index.html ]; then
+          wget -qO /tmp/weihua-site.tgz https://weihua-toys.traesite.cn/assets/weihua-site.tgz
+          tar -xzf /tmp/weihua-site.tgz -C /srv
+        fi
+        exec httpd -f -p 80 -h /srv
+
+volumes:
+  weihua-html:
