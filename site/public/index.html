@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>伟华玩具 · 毛绒玩具打样定制与批量生产 | 东莞茶山</title>
+<meta name="description" content="东莞市茶山伟华玩具商贸，30 年毛绒玩具行业经验，设计师专注毛绒玩具设计 25 年，自有 50 人玩具工厂。承接来图打样、来样复刻、OEM/ODM 定制生产。电话 15362096949。" />
+<meta name="theme-color" content="#f4fafb" />
+<style>
+  :root {
+    --bg: #f4fafb;
+    --bg-2: #e8f3f5;
+    --surface: #ffffff;
+    --ink: #16323a;
+    --ink-2: #4d6871;
+    --ink-3: #7c949c;
+    --line: #d6e6ea;
+    --line-strong: #bcd6dc;
+    --brand: #2b7fa8;
+    --brand-dark: #145c7d;
+    --brand-soft: #e2f1f7;
+    --amber: #c8a02c;
+    --gold: #c8a02c;
+    --green: #3d8a67;
+    --radius: 20px;
+    --max: 1160px;
+    --shadow-sm: 0 4px 16px -6px rgba(20, 62, 82, 0.16);
+    --shadow: 0 20px 50px -22px rgba(20, 62, 82, 0.32);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  svg { display: block; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------------- header ---------------- */
+  header {
+    position: sticky; top: 0; z-index: 60;
+    background: rgba(244, 250, 251, 0.88);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  header.scrolled { border-bottom-color: var(--line); box-shadow: 0 6px 20px -14px rgba(20, 62, 82, 0.35); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 18px; }
+
+  .logo { display: flex; align-items: center; gap: 11px; }
+  .logo-img { width: 46px; height: auto; }
+  .logo-chip { background: #fff; border-radius: 12px; padding: 9px 11px; display: inline-flex; }
+  .logo-chip img { width: 172px; height: auto; }
+  .brand-logo { width: 100%; max-width: 208px; height: auto; margin: 0 0 20px; }
+  .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .logo-name { font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+  .logo-sub { font-size: 10.5px; color: var(--ink-3); letter-spacing: 0.1em; }
+
+  .nav-links { display: flex; align-items: center; gap: 30px; }
+  .nav-links a { font-size: 14.5px; color: var(--ink-2); transition: color 0.2s ease; }
+  .nav-links a:hover { color: var(--brand-dark); }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    border: 1px solid transparent; border-radius: 12px;
+    padding: 11px 20px; font-size: 14.5px; font-weight: 700;
+    cursor: pointer; transition: transform 0.18s ease, box-shadow 0.22s ease,
+      background 0.22s ease, border-color 0.22s ease, color 0.2s ease;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: linear-gradient(140deg, #38a3c6, #1b6d92);
+    color: #fff;
+    box-shadow: 0 12px 26px -12px rgba(27, 109, 146, 0.85);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -14px rgba(27, 109, 146, 1); }
+  .btn-ghost { background: #fff; border-color: var(--line-strong); color: var(--ink); }
+  .btn-ghost:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+  .btn-lg { padding: 14px 26px; font-size: 16px; border-radius: 14px; }
+
+  .menu-toggle {
+    display: none; width: 42px; height: 42px; border-radius: 12px;
+    border: 1px solid var(--line-strong); background: #fff; color: var(--ink);
+    place-items: center;
+  }
+
+  /* ---------------- hero ---------------- */
+  .hero { position: relative; padding: 64px 0 72px; overflow: hidden; }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(600px 340px at 82% 8%, rgba(200, 160, 44, 0.22), transparent 70%),
+      radial-gradient(520px 320px at 6% 72%, rgba(43, 127, 168, 0.15), transparent 72%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    position: relative;
+    display: grid; grid-template-columns: 1.06fr 0.94fr;
+    gap: 54px; align-items: center;
+  }
+
+  .badge {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 6px 15px 6px 7px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+    font-size: 12.5px; color: var(--ink-2);
+  }
+  .badge-tag {
+    background: var(--brand-soft); color: var(--brand-dark);
+    font-weight: 800; font-size: 11.5px;
+    padding: 3px 9px; border-radius: 999px;
+  }
+
+  h1 {
+    margin: 22px 0 0;
+    font-size: clamp(34px, 4.6vw, 55px);
+    line-height: 1.16;
+    letter-spacing: -0.03em;
+    font-weight: 850;
+  }
+  h1 .hl {
+    position: relative; color: var(--brand-dark);
+    background: linear-gradient(transparent 62%, rgba(200, 160, 44, 0.42) 62%);
+    padding: 0 2px;
+  }
+  .hero-sub { margin: 20px 0 0; font-size: clamp(15px, 1.5vw, 17px); color: var(--ink-2); max-width: 33em; }
+  .hero-slogan {
+    margin: 18px 0 0; font-size: 14px; color: var(--brand-dark);
+    background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--brand);
+    border-radius: 10px; padding: 10px 14px; max-width: 33em;
+  }
+  .hero-slogan span { font-weight: 800; letter-spacing: 0.02em; }
+  .hero-cta { margin-top: 30px; display: flex; gap: 13px; flex-wrap: wrap; }
+  .hero-meta { margin: 16px 0 0; font-size: 13px; color: var(--ink-3); display: flex; gap: 18px; flex-wrap: wrap; }
+  .hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* hero visual */
+  .visual { position: relative; }
+  .visual-card {
+    position: relative;
+    border-radius: 30px;
+    background: linear-gradient(165deg, #fff, #eef7f8);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    padding: 26px;
+  }
+  .stitch {
+    position: absolute; inset: 10px;
+    border: 2px dashed rgba(43, 127, 168, 0.26);
+    border-radius: 22px; pointer-events: none;
+  }
+  .float-badge {
+    position: absolute;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 9px 13px;
+    box-shadow: 0 10px 26px -14px rgba(20, 62, 82, 0.5);
+    font-size: 12.5px; font-weight: 700; line-height: 1.35;
+  }
+  .float-badge small { display: block; font-weight: 500; font-size: 11px; color: var(--ink-3); }
+  .fb-1 { top: 18px; right: -8px; }
+  .fb-2 { bottom: 74px; left: -14px; }
+  .visual-foot {
+    display: flex; justify-content: space-between; gap: 12px;
+    margin-top: 18px; font-size: 12.5px; color: var(--ink-2);
+    border-top: 1px dashed var(--line-strong); padding-top: 14px;
+  }
+  .visual-foot b { color: var(--brand-dark); }
+
+  .hero-photo {
+    border-radius: 20px; overflow: hidden;
+    background: #e6f1f3;
+    aspect-ratio: 1 / 1.1;
+  }
+  .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+
+  .figure {
+    margin: 0; border-radius: 18px; overflow: hidden;
+    background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+  }
+  .figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .figure figcaption {
+    padding: 11px 15px; font-size: 12.5px; color: var(--ink-3);
+    border-top: 1px solid var(--line); background: #fbfefe;
+  }
+  .case-grid { margin-top: 44px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 18px; align-items: start; }
+  .case-grid .figure img { height: auto; object-fit: contain; }
+  .case-specs { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .case-specs span {
+    font-size: 13px; color: var(--brand-dark); background: var(--brand-soft);
+    border: 1px solid rgba(43, 127, 168, 0.22); border-radius: 999px; padding: 7px 15px;
+  }
+  .factory-photo { grid-column: 1 / -1; }
+  .figure.wide { margin: 40px auto 0; max-width: 880px; }
+  .figure.wide img { height: auto; }
+
+  /* ---------------- trust strip ---------------- */
+  .trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fbfefe; }
+  .trust-inner {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 10px; padding: 26px 0;
+  }
+  .trust-item { text-align: center; padding: 0 10px; border-right: 1px solid var(--line); }
+  .trust-item:last-child { border-right: 0; }
+  .trust-num { font-size: 26px; font-weight: 850; letter-spacing: -0.02em; color: var(--brand-dark); line-height: 1.2; }
+  .trust-label { font-size: 12.5px; color: var(--ink-2); }
+
+  /* ---------------- sections ---------------- */
+  .section { padding: 88px 0; }
+  .section.alt { background: linear-gradient(180deg, #fbfefe, var(--bg-2)); }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 800;
+    letter-spacing: 0.16em; color: #8f6f12;
+    text-transform: uppercase;
+  }
+  h2 {
+    margin: 12px 0 0;
+    font-size: clamp(26px, 3.2vw, 38px);
+    line-height: 1.25; letter-spacing: -0.025em; font-weight: 820;
+  }
+  .sec-head { max-width: 640px; }
+  .sec-head p { margin: 14px 0 0; color: var(--ink-2); font-size: 15.5px; }
+  .center { margin-left: auto; margin-right: auto; text-align: center; }
+
+  /* philosophy */
+  .philosophy { background: linear-gradient(180deg, #fbfefe, #e9f3f4); }
+  .hearts { margin-top: 46px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .heart-item {
+    background: #fff; border: 1px solid var(--line); border-radius: 18px;
+    padding: 24px 18px; text-align: center;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+  .heart-item:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .heart-word {
+    display: inline-block; font-size: 19px; font-weight: 850; letter-spacing: 0.06em;
+    color: #8f6f12; padding-bottom: 10px; margin-bottom: 10px;
+    border-bottom: 2px dashed rgba(200, 160, 44, 0.45);
+  }
+  .heart-item p { margin: 0; font-size: 13.5px; color: var(--ink-2); text-align: left; }
+
+  /* services */
+  .cards { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px 24px; transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--line-strong); }
+  .card-ico {
+    width: 44px; height: 44px; border-radius: 13px; margin-bottom: 16px;
+    background: var(--brand-soft); color: var(--brand-dark);
+    display: grid; place-items: center;
+  }
+  .card-ico svg { width: 22px; height: 22px; }
+  .card h3 { margin: 0 0 7px; font-size: 16.5px; font-weight: 780; letter-spacing: -0.01em; }
+  .card p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+
+  /* process */
+  .steps { margin-top: 46px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .step {
+    position: relative; background: #fff; border: 1px solid var(--line);
+    border-radius: 16px; padding: 22px 18px;
+  }
+  .step-no {
+    display: inline-grid; place-items: center;
+    width: 28px; height: 28px; border-radius: 9px;
+    background: var(--green); color: #fff; font-size: 13px; font-weight: 800;
+    margin-bottom: 12px;
+  }
+  .step h3 { margin: 0 0 6px; font-size: 15px; font-weight: 760; }
+  .step p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+
+  /* categories */
+  .cats { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .cat {
+    display: flex; align-items: center; gap: 14px;
+    background: #fff; border: 1px solid var(--line); border-radius: 16px;
+    padding: 18px 20px;
+  }
+  .cat svg { width: 30px; height: 30px; color: var(--brand); flex: none; }
+  .cat b { display: block; font-size: 15px; font-weight: 760; }
+  .cat span { font-size: 12.5px; color: var(--ink-3); }
+
+  /* factory */
+  .factory { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: center; }
+  .checklist { margin-top: 26px; display: flex; flex-direction: column; gap: 16px; }
+  .check-item { display: flex; gap: 13px; }
+  .check-item svg { width: 21px; height: 21px; color: var(--green); flex: none; margin-top: 3px; }
+  .check-item b { display: block; font-size: 15.5px; font-weight: 760; }
+  .check-item span { font-size: 14px; color: var(--ink-2); }
+
+  .panel {
+    background: #fff; border: 1px solid var(--line); border-radius: 24px;
+    padding: 26px; box-shadow: var(--shadow-sm);
+  }
+  .panel-title { font-size: 13px; font-weight: 800; letter-spacing: 0.06em; color: var(--ink-3); text-transform: uppercase; }
+  .spec { margin-top: 16px; display: flex; flex-direction: column; }
+  .spec-row {
+    display: flex; justify-content: space-between; gap: 16px;
+    padding: 12px 0; border-bottom: 1px dashed var(--line);
+    font-size: 14px;
+  }
+  .spec-row:last-child { border-bottom: 0; }
+  .spec-row span { color: var(--ink-2); }
+  .spec-row b { font-weight: 760; text-align: right; }
+
+  /* faq */
+  .faq { margin-top: 40px; max-width: 860px; margin-left: auto; margin-right: auto; }
+  details {
+    background: #fff; border: 1px solid var(--line); border-radius: 15px;
+    padding: 0 20px; margin-bottom: 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  details[open] { border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
+  summary {
+    cursor: pointer; list-style: none;
+    padding: 17px 30px 17px 0; position: relative;
+    font-size: 15.5px; font-weight: 720;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: ""; position: absolute; right: 4px; top: 50%;
+    width: 9px; height: 9px; margin-top: -6px;
+    border-right: 2px solid var(--brand); border-bottom: 2px solid var(--brand);
+    transform: rotate(45deg); transition: transform 0.25s ease;
+  }
+  details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+  details p { margin: 0; padding: 0 0 18px; font-size: 14.5px; color: var(--ink-2); }
+
+  /* contact */
+  .contact-card {
+    position: relative; overflow: hidden;
+    border-radius: 28px; border: 1px solid var(--line-strong);
+    background: linear-gradient(140deg, #eaf7f9, #d7edf2 55%, #c9e4ee);
+    padding: 56px 40px; text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .contact-card::after {
+    content: ""; position: absolute; width: 320px; height: 320px;
+    right: -110px; top: -120px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(200, 160, 44, 0.28), transparent 66%);
+  }
+  .contact-card h2 { max-width: 18em; margin-left: auto; margin-right: auto; }
+  .contact-card > p { margin: 14px auto 0; max-width: 540px; color: #335d69; font-size: 15.5px; }
+  .phone {
+    display: inline-flex; align-items: center; gap: 12px;
+    margin-top: 28px; padding: 15px 30px; border-radius: 16px;
+    background: #fff; border: 1px solid var(--line-strong);
+    font-size: clamp(22px, 3vw, 30px); font-weight: 850; letter-spacing: 0.01em;
+    color: var(--brand-dark); box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.25s ease;
+  }
+  .phone:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .phone svg { width: 24px; height: 24px; }
+  .contact-meta { margin-top: 20px; font-size: 13.5px; color: #4a6b76; display: flex; gap: 8px 24px; justify-content: center; flex-wrap: wrap; }
+  .contact-actions { margin-top: 26px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  .qr {
+    display: flex; align-items: center; gap: 18px;
+    max-width: 430px; margin: 26px auto 0;
+    background: #fff; border: 1px solid var(--line-strong); border-radius: 16px;
+    padding: 14px 18px; box-shadow: var(--shadow-sm); text-align: left;
+  }
+  .qr img { width: 116px; height: auto; border-radius: 8px; flex: none; }
+  .qr-text { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--ink-2); }
+  .qr-text b { font-size: 15.5px; color: var(--ink); }
+
+  /* footer */
+  footer { background: #0f262d; color: #dcebef; padding: 52px 0 30px; margin-top: 0; }
+  .foot-grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 34px; }
+  .foot-brand .logo-name { color: #fff; }
+  .foot-brand .logo-sub { color: #9db6bd; }
+  .foot-brand p { margin: 16px 0 0; font-size: 13.5px; color: #9db6bd; max-width: 300px; }
+  .foot-col h4 { margin: 0 0 13px; font-size: 13px; font-weight: 780; color: #fff; letter-spacing: 0.04em; }
+  .foot-col li { margin-bottom: 9px; }
+  .foot-col a, .foot-col span { font-size: 13.5px; color: #9db6bd; }
+  .foot-col a:hover { color: #fff; }
+  .foot-bottom {
+    margin-top: 38px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    font-size: 12.5px; color: #7b959c;
+  }
+
+  /* mobile call bar */
+  .call-bar {
+    display: none;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(244, 250, 251, 0.96);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+    gap: 10px;
+  }
+  .call-bar .btn { flex: 1; }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------------- responsive ---------------- */
+  @media (max-width: 1000px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .visual { max-width: 460px; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .cards, .cats { grid-template-columns: repeat(2, 1fr); }
+    .hearts { grid-template-columns: repeat(3, 1fr); }
+    .factory { grid-template-columns: 1fr; gap: 32px; }
+    .case-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 760px) {
+    .nav-links { display: none; }
+    .menu-toggle { display: grid; }
+    .nav .btn-ghost { display: none; }
+    .hero { padding: 40px 0 56px; }
+    .section { padding: 62px 0; }
+    .cards, .cats, .steps { grid-template-columns: 1fr; }
+    .hearts { grid-template-columns: 1fr 1fr; }
+    .trust-inner { grid-template-columns: 1fr 1fr; row-gap: 22px; }
+    .trust-item:nth-child(2) { border-right: 0; }
+    .float-badge { display: none; }
+    .contact-card { padding: 42px 22px; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .call-bar { display: flex; }
+    body { padding-bottom: 68px; }
+  }
+  .mobile-menu {
+    display: none; flex-direction: column; padding: 8px 24px 20px;
+    border-bottom: 1px solid var(--line); background: #f8fcfd;
+  }
+  .mobile-menu a { padding: 12px 2px; font-size: 15px; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="wrap">
+    <nav class="nav" id="nav">
+      <a class="logo" href="#top">
+        <img class="logo-img" src="assets/logo-mark.png" alt="伟华玩具标志" width="46" height="39" />
+        <span class="logo-text">
+          <span class="logo-name">伟华玩具</span>
+          <span class="logo-sub">毛绒玩具定制工厂</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#services">定制服务</a>
+        <a href="#process">合作流程</a>
+        <a href="#categories">产品品类</a>
+        <a href="#factory">工厂实力</a>
+        <a href="#faq">常见问题</a>
+      </div>
+
+      <a class="btn btn-primary" href="tel:15362096949">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.7 2.5 2.5 0 0 1 6.5 3z"/></svg>
+        15362096949
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">定制服务</a>
+    <a href="#process">合作流程</a>
+    <a href="#categories">产品品类</a>
+    <a href="#factory">工厂实力</a>
+    <a href="#faq">常见问题</a>
+    <a href="tel:15362096949">电话咨询 15362096949</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="badge-tag">东莞茶山</span>30 年毛绒玩具制造经验</span>
+
+        <h1>毛绒玩具<br /><span class="hl">打样定制</span>与批量生产</h1>
+
+        <p class="hero-sub">
+          本人专注毛绒玩具设计 25 年，自有 50 人玩具工厂。承接来图打样、来样复刻与 OEM / ODM 代工，
+          从造型设计到量产出货，一个对接人跟到底。
+        </p>
+
+        <p class="hero-slogan">
+          五心缝制 · <span>用心 诚心 细心 耐心 爱心</span> —— 父母放心、孩子开心的毛绒玩具
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="tel:15362096949">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.7 2.5 2.5 0 0 1 6.5 3z"/></svg>
+            电话咨询 15362096949
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#process">看看合作流程</a>
+        </div>
+
+        <p class="hero-meta">
+          <span>◦ 先打样，确认后再量产</span>
+          <span>◦ 报价与排期电话沟通</span>
+        </p>
+      </div>
+
+      <div class="visual reveal">
+        <div class="visual-card">
+          <span class="stitch"></span>
+          <div class="hero-photo">
+            <img src="assets/hero-plush.jpg" alt="毛绒玩具样品：小狗扶手枕、小熊公仔与毛绒抱枕" width="1680" height="2240" />
+          </div>
+
+          <div class="float-badge fb-1">25 年<small>毛绒玩具设计</small></div>
+          <div class="float-badge fb-2">50 人<small>自有玩具工厂</small></div>
+
+          <div class="visual-foot">
+            <span>造型 / 面料 / 工艺 <b>逐一确认</b></span>
+            <span>打样 → 封样 → 量产</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-inner">
+        <div class="trust-item">
+          <div class="trust-num">30 年</div>
+          <div class="trust-label">毛绒玩具行业经验</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">25 年</div>
+          <div class="trust-label">专注毛绒玩具设计</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">50 人</div>
+          <div class="trust-label">自有工厂生产团队</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">东莞茶山</div>
+          <div class="trust-label">工厂所在地 · 欢迎看厂</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHILOSOPHY -->
+  <section class="section philosophy" id="philosophy">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">经营理念</span>
+        <h2>五心缝制</h2>
+        <p>用心、诚心、细心、耐心、爱心 —— 做出让父母放心、孩子开心的毛绒玩具。</p>
+      </div>
+
+      <div class="hearts">
+        <div class="heart-item reveal">
+          <span class="heart-word">用心</span>
+          <p>从选料到走线都按能交给自己孩子的标准来做。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">诚心</span>
+          <p>能做就说能做，做不到的工艺提前讲清楚，不拿样品糊弄。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">细心</span>
+          <p>眼睛、鼻子、缝合位置逐个对版，细节对了整体才像。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">耐心</span>
+          <p>一次不满意就改一次，陪你改到确认再量产。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">爱心</span>
+          <p>玩具最终是给孩子抱的，安全与手感永远排第一位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">定制服务</span>
+        <h2>有图、有样、或只有一个想法，都能做</h2>
+        <p>从单款打样到长期代工，按你的实际情况安排工艺与排产，不硬套模板。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5V19a1 1 0 0 0 1 1h2.5L19 8.5a2.1 2.1 0 0 0-3-3L4 16.5z"/><path d="M14.5 6.5l3 3"/></svg>
+          </div>
+          <h3>来图打样</h3>
+          <p>提供设计稿、参考图或手绘草图，按图还原造型比例、表情与配色，先出样再谈量产。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.4"/><path d="M3.5 10h17M9 5v14"/></svg>
+          </div>
+          <h3>来样复刻</h3>
+          <p>寄来实物样品，拆解版型、面料与工艺，还原手感与细节，做出可量产的版本。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l8 4.2v8.6L12 20.5 4 16.3V7.7l8-4.2z"/><path d="M12 12l8-4.3M12 12v8.5M12 12L4 7.7"/></svg>
+          </div>
+          <h3>OEM / ODM 代工</h3>
+          <p>来料贴牌生产，或由我们参与结构设计与工艺建议，共同把一个方向做成成品。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.5v9M9 10.2h4.4a1.8 1.8 0 0 1 0 3.6H9"/></svg>
+          </div>
+          <h3>面料与工艺选型</h3>
+          <p>长短毛绒、水晶超柔、抓绒等面料搭配刺绣、丝印、热转印工艺，手感与成本一起算。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5l8-4 8 4-8 4-8-4z"/><path d="M4 8.5v7l8 4 8-4v-7"/><path d="M12 12.5v7"/></svg>
+          </div>
+          <h3>批量生产</h3>
+          <p>自有 50 人车间按订单排产，从裁片、车缝、填充到整形包装一条线跟进交期。</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7 3v5.2c0 4.4-3 7.6-7 8.8-4-1.2-7-4.4-7-8.8V6.5l7-3z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.4"/></svg>
+          </div>
+          <h3>质检与包装</h3>
+          <p>来料、过程、出货三道检查；吊牌、洗水唛、包装袋与唛头按你的要求配套。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section alt" id="process">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">合作流程</span>
+        <h2>五步走完，从沟通到出货</h2>
+        <p>每一步都有明确的确认节点，样品不确认不进入量产。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-no">1</span>
+          <h3>需求沟通</h3>
+          <p>电话说明用途、款式方向、数量与交期预期，先判断工艺可行性。</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">2</span>
+          <h3>方案与报价</h3>
+          <p>确定尺寸、面料与工艺组合，给出打样与量产各自的报价口径。</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">3</span>
+          <h3>打样确认</h3>
+          <p>出样后看实物，调整版型、表情、配色与手感，直到确认。</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">4</span>
+          <h3>封样量产</h3>
+          <p>以确认样封样为标准安排生产，自有车间跟进每日进度。</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">5</span>
+          <h3>质检出货</h3>
+          <p>出货前抽检、按需配套包装，安排发货并提供后续补单支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="categories">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">产品品类</span>
+        <h2>这些毛绒品类，我们做得比较多</h2>
+        <p>品类不同，版型和工艺重点也不同，按你的目标市场来定方案。</p>
+      </div>
+
+      <figure class="figure wide reveal">
+        <img src="assets/categories.jpg" alt="毛绒玩具品类：毛绒挂件、抱枕、公仔与毛绒帽" width="2240" height="1680" loading="lazy" />
+      </figure>
+
+      <div class="cats">
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.6" cy="8" r="2.4"/><circle cx="15.4" cy="8" r="2.4"/><path d="M12 11.4c3.4 0 6 2.2 6 4.7 0 2-2.4 3.3-6 3.3s-6-1.3-6-3.3c0-2.5 2.6-4.7 6-4.7z"/></svg>
+          <div><b>毛绒公仔</b><span>动物、人物、吉祥物造型</span></div>
+        </div>
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="17" height="11" rx="3.4"/><path d="M7.5 7V5.6M16.5 7V5.6"/></svg>
+          <div><b>抱枕靠垫</b><span>异形抱枕、U 型枕、坐垫</span></div>
+        </div>
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.2"/><path d="M12 12.2v6.4M9.4 15.4h5.2"/></svg>
+          <div><b>挂件钥匙扣</b><span>包挂、钥匙扣、小尺寸配件</span></div>
+        </div>
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 10.4l5.9-.8L12 4.2z"/></svg>
+          <div><b>企业礼品</b><span>活动赠品、周年纪念、节庆款</span></div>
+        </div>
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6l3.2 6.2 6.3.9-4.6 4.4 1.1 6.2-6-3.1-6 3.1 1.1-6.2L3 10.7l6.3-.9L12 3.6z"/></svg>
+          <div><b>IP 周边衍生品</b><span>动漫、品牌形象二次落地</span></div>
+        </div>
+        <div class="cat reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 4.5h7l1.6 4.2-2.4 1.1a7.2 7.2 0 0 1-5.4 0L6.9 8.7l1.6-4.2z"/><path d="M12 12.2v7.3"/></svg>
+          <div><b>毛绒服饰配件</b><span>毛绒帽、围巾、手套、包袋</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE -->
+  <section class="section" id="case">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">打样案例</span>
+        <h2>先画清结构，再动手做样</h2>
+        <p>每款在打样前都会出正视图、侧视图、俯视图、仰视图和底部结构，尺寸、面料、工艺双方确认后再开工，减少来回返工。</p>
+      </div>
+
+      <div class="case-grid">
+        <figure class="figure reveal">
+          <img src="assets/sampling-desk.jpg" alt="打样工作台：小狗造型设计稿、面料样卡与毛绒样品" width="2240" height="1680" loading="lazy" />
+          <figcaption>设计稿 → 面料选样 → 手工打样</figcaption>
+        </figure>
+        <figure class="figure reveal">
+          <img src="assets/case-handler-dog.png" alt="38cm 小狗造型扶手垫的三视图与底部结构打样沟通图" width="610" height="430" loading="lazy" />
+          <figcaption>38cm 小狗造型扶手垫 · 三视图与底部结构（打样沟通图）</figcaption>
+        </figure>
+      </div>
+
+      <div class="case-specs">
+        <span>总长 38cm</span>
+        <span>暖棕色短毛绒</span>
+        <span>底部防滑颗粒</span>
+        <span>黑色固定绑带 ×2</span>
+        <span>可试装调整</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTORY -->
+  <section class="section alt" id="factory">
+    <div class="wrap factory">
+      <figure class="figure factory-photo reveal">
+        <img src="assets/workshop.jpg" alt="伟华玩具自有生产车间：缝纫机、面料与毛绒半成品" width="2240" height="1680" loading="lazy" />
+        <figcaption>自有车间：裁片、车缝、填充、手工、包装分工作业</figcaption>
+      </figure>
+
+      <div class="reveal">
+        <span class="eyebrow">工厂实力</span>
+        <h2>自有工厂，设计和生产在同一条线上</h2>
+        <p style="color:var(--ink-2);margin-top:14px;font-size:15.5px">
+          很多定制卡在“设计说了做不到、工厂说做不出效果”。我们设计端和生产端是一套人，
+          打样阶段就能把量产风险提前解决。
+        </p>
+
+        <div class="checklist">
+          <div class="check-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.6l5 5L20 6.8"/></svg>
+            <div><b>25 年设计经验直接对接</b><span>需求沟通到版型调整，都由懂设计的人来判断。</span></div>
+          </div>
+          <div class="check-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.6l5 5L20 6.8"/></svg>
+            <div><b>50 人自有车间</b><span>裁片、车缝、填充、手工、包装分工明确，进度可追。</span></div>
+          </div>
+          <div class="check-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.6l5 5L20 6.8"/></svg>
+            <div><b>三道质检</b><span>来料检验、过程巡检、出货抽检，问题在厂内解决。</span></div>
+          </div>
+          <div class="check-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.6l5 5L20 6.8"/></svg>
+            <div><b>可按目标市场配合送检</b><span>有出口或平台要求时，配合第三方检测流程，具体按项目沟通。</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <img class="brand-logo" src="assets/logo-full.png" alt="伟华毛绒玩具 WEIHUA PLUSH TOYS" width="1474" height="1166" loading="lazy" />
+        <div class="panel-title">工厂档案</div>
+        <div class="spec">
+          <div class="spec-row"><span>工厂名称</span><b>东莞市茶山伟华玩具商贸</b></div>
+          <div class="spec-row"><span>工厂地址</span><b>广东省东莞市茶山镇南社村筋蒲路五巷三号之三</b></div>
+          <div class="spec-row"><span>联系人</span><b>王先生</b></div>
+          <div class="spec-row"><span>行业经验</span><b>30 年</b></div>
+          <div class="spec-row"><span>设计经验</span><b>25 年（本人）</b></div>
+          <div class="spec-row"><span>生产团队</span><b>50 人自有工厂</b></div>
+          <div class="spec-row"><span>主营</span><b>毛绒玩具打样 · 定制 · 代工</b></div>
+          <div class="spec-row"><span>联系电话</span><b>15362096949</b></div>
+          <div class="spec-row"><span>微信</span><b>18925568891</b></div>
+        </div>
+        <a class="btn btn-primary" href="tel:15362096949" style="width:100%;margin-top:22px">打电话直接沟通</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2>合作前大家最常问的几件事</h2>
+      </div>
+
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>没有设计图，只有一个想法能做吗？</summary>
+          <p>可以。你可以提供参考图、手绘草图，或者只是描述用途和想要的感觉，由 25 年毛绒玩具设计经验的设计师帮你把它落成可生产的造型方案。</p>
+        </details>
+        <details class="reveal">
+          <summary>起订量怎么算？</summary>
+          <p>起订量与款式尺寸、面料、工艺复杂度和颜色数量都有关系。电话说明用途和预计数量，能更快给出准确口径和报价。</p>
+        </details>
+        <details class="reveal">
+          <summary>打样要多久？</summary>
+          <p>打样排期取决于款式结构与工艺（异形、多部件、刺绣面积、是否带电子件等）。确认方案后进入排期，具体时间以沟通结果为准。</p>
+        </details>
+        <details class="reveal">
+          <summary>能不能贴我们自己的品牌？</summary>
+          <p>支持 OEM 贴牌。吊牌、洗水唛、布标、包装袋都可以按你的品牌要求制作，也可以只做裸装由你自行包装。</p>
+        </details>
+        <details class="reveal">
+          <summary>怎么保证大货和样品一致？</summary>
+          <p>打样确认后封样，量产以封样为标准执行；过程中有巡检，出货前再做抽检，发现问题在厂内返修而不是发到你手上。</p>
+        </details>
+        <details class="reveal">
+          <summary>工厂在哪里？可以来看厂吗？</summary>
+          <p>工厂在广东省东莞市茶山镇南社村筋蒲路五巷三号之三。欢迎到厂看样、看产线、看工艺，提前打个电话约时间，我们安排人对接。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" style="padding-top:10px">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <h2>有款要打样？直接打个电话最快</h2>
+        <p>把用途、数量和大致的款式方向说清楚，当天就能判断工艺可行性和报价口径。</p>
+
+        <a class="phone" href="tel:15362096949">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.7 2.5 2.5 0 0 1 6.5 3z"/></svg>
+          15362096949
+        </a>
+
+        <p style="margin:14px 0 0">
+          <a href="card.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--brand-dark);font-weight:700;text-decoration:none;box-shadow:var(--shadow-sm)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+            查看 / 转发电子名片
+          </a>
+        </p>
+
+        <div class="contact-meta">
+          <span>东莞市茶山伟华玩具商贸 · 联系人 王先生</span>
+          <span>电话 / 微信：15362096949 · 18925568891</span>
+          <span>地址：广东省东莞市茶山镇南社村筋蒲路五巷三号之三</span>
+        </div>
+
+        <div class="qr">
+          <img src="assets/wechat-qr.jpg" alt="微信二维码，扫码添加王先生" width="520" height="520" loading="lazy" />
+          <div class="qr-text">
+            <b>微信扫码添加</b>
+            <span>王先生 · 专业玩具 · 广东东莞</span>
+            <span>微信号 18925568891</span>
+            <span>加微信可直接发图问价</span>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:15362096949">立即拨打</a>
+          <a class="btn btn-ghost btn-lg" href="#services">再看定制服务</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-chip">
+            <img src="assets/logo-full.png" alt="伟华毛绒玩具 WEIHUA PLUSH TOYS" width="1474" height="1166" />
+          </span>
+        </a>
+        <p>东莞市茶山伟华玩具商贸 · 30 年毛绒玩具行业经验，25 年专注设计，50 人自有工厂，承接打样、定制与代工。</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>定制服务</h4>
+        <ul>
+          <li><a href="#services">来图打样</a></li>
+          <li><a href="#services">来样复刻</a></li>
+          <li><a href="#services">OEM / ODM 代工</a></li>
+          <li><a href="#services">批量生产</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li><a href="tel:15362096949">电话：15362096949（王先生）</a></li>
+          <li><span>微信：18925568891</span></li>
+          <li><span>地址：广东省东莞市茶山镇南社村筋蒲路五巷三号之三</span></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 东莞市茶山伟华玩具商贸 · 保留所有权利</span>
+      <span>毛绒玩具打样定制 · 东莞茶山</span>
+      <span>页面配图为示意素材</span>
+    </div>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn-ghost" href="#services">定制服务</a>
+  <a class="btn btn-primary" href="tel:15362096949">拨打电话 15362096949</a>
+</div>
+
+<script>
+  const header = document.getElementById('site-header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const nav = document.getElementById('nav');
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open') || mobileMenu.style.display === 'flex';
+    const next = mobileMenu.style.display === 'flex' ? 'none' : 'flex';
+    mobileMenu.style.display = next;
+    menuToggle.setAttribute('aria-expanded', String(next === 'flex'));
+    if (open === false) nav.classList.remove('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach((a) =>
+    a.addEventListener('click', () => {
+      mobileMenu.style.display = 'none';
+      menuToggle.setAttribute('aria-expanded', 'false');
+    })
+  );
+
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    revealEls.forEach((el) => io.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('in'));
+  }
+</script>
+</body>
+</html>

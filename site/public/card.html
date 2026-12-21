@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>伟华毛绒玩具 · 电子名片 | 王先生</title>
+<meta name="description" content="东莞市茶山伟华玩具商贸 · 王先生 · 毛绒玩具打样定制，30年行业经验，25年毛绒设计，50人自有工厂。电话微信 15362096949。" />
+<meta name="theme-color" content="#2b7fa8" />
+<style>
+  :root {
+    --bg: #f4fafb;
+    --surface: #ffffff;
+    --ink: #16323a;
+    --ink-2: #4d6871;
+    --ink-3: #7c949c;
+    --line: #d6e6ea;
+    --line-strong: #bcd6dc;
+    --brand: #2b7fa8;
+    --brand-dark: #145c7d;
+    --brand-soft: #e2f1f7;
+    --gold: #c8a02c;
+    --green: #3d8a67;
+    --shadow-sm: 0 4px 16px -6px rgba(20, 62, 82, 0.16);
+    --shadow: 0 20px 50px -22px rgba(20, 62, 82, 0.32);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(120% 60% at 80% 0%, rgba(200, 160, 44, 0.13), transparent 60%),
+      radial-gradient(120% 70% at 0% 30%, rgba(43, 127, 168, 0.12), transparent 62%),
+      linear-gradient(180deg, #fbfdfd, var(--bg) 45%, #e8f3f5);
+    min-height: 100vh;
+    padding: 18px 16px calc(30px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: center;
+  }
+  .card {
+    width: 100%;
+    max-width: 480px;
+    background: var(--surface);
+    border-radius: 26px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+  /* 顶部品牌区 */
+  .brand {
+    padding: 26px 22px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff, #f7fcfd);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand img { width: 96px; height: 96px; object-fit: contain; display: block; margin: 0 auto 10px; }
+  .brand h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 2px;
+    color: var(--brand-dark);
+    font-weight: 800;
+  }
+  .brand .rule { width: 68px; height: 5px; border-radius: 3px; background: var(--gold); margin: 12px auto 10px; }
+  .brand p { margin: 0; font-size: 13.5px; color: var(--ink-2); letter-spacing: 0.5px; }
+
+  /* 个人信息 */
+  .who { padding: 20px 22px 6px; text-align: center; }
+  .who .name { font-size: 27px; font-weight: 800; letter-spacing: 3px; }
+  .who .company { margin-top: 7px; font-size: 13px; color: var(--ink-3); letter-spacing: 0.5px; }
+  .tags { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
+  .tags span {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--brand-dark);
+    background: var(--brand-soft);
+    border-radius: 999px;
+    padding: 6px 12px;
+  }
+  .tags span.g { color: #2c6a4d; background: #e6f4ed; }
+  .tags span.gold { color: #8a6b12; background: #fbf3dc; }
+
+  /* 操作按钮 */
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; padding: 18px 22px 6px; }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 50px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    padding: 0 10px;
+    transition: transform 0.15s ease;
+  }
+  .btn:active { transform: scale(0.975); }
+  .btn svg { width: 17px; height: 17px; flex: none; }
+  .btn-primary { background: var(--brand); color: #fff; box-shadow: 0 10px 22px -12px rgba(43, 127, 168, 0.85); }
+  .btn-ghost { background: #fff; color: var(--brand-dark); border-color: var(--line-strong); }
+  .btn-green { background: #fff; color: #2c6a4d; border-color: #bfe0cf; }
+  .btn-gold { background: #fff; color: #8a6b12; border-color: #ecdcae; }
+
+  /* 二维码 */
+  .qr { display: flex; align-items: center; gap: 14px; margin: 16px 22px 0; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fafdfd; }
+  .qr img { width: 96px; height: 96px; border-radius: 10px; display: block; background: #fff; }
+  .qr b { display: block; font-size: 14.5px; margin-bottom: 4px; }
+  .qr span { display: block; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; }
+
+  /* 信息行 */
+  .rows { padding: 16px 22px 4px; }
+  .row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px dashed var(--line);
+    text-decoration: none;
+    color: inherit;
+  }
+  .row:last-child { border-bottom: 0; }
+  .row i { width: 4px; border-radius: 3px; background: var(--brand); flex: none; align-self: stretch; min-height: 26px; }
+  .row i.g { background: var(--green); }
+  .row i.gold { background: var(--gold); }
+  .row .k { font-size: 12.5px; color: var(--ink-3); letter-spacing: 3px; padding-top: 4px; flex: none; width: 34px; }
+  .row .v { font-size: 15.5px; font-weight: 700; line-height: 1.55; letter-spacing: 0.3px; }
+  .row .v small { display: block; font-size: 12px; font-weight: 400; color: var(--ink-3); letter-spacing: 0; }
+  .row .go { margin-left: auto; color: var(--ink-3); font-size: 12px; padding-top: 6px; flex: none; }
+
+  /* 理念条 */
+  .creed { margin: 8px 22px 18px; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, #eef8fa, #f7fbf5); border: 1px solid var(--line); text-align: center; }
+  .creed b { display: block; font-size: 15px; color: #8a6b12; letter-spacing: 5px; margin-bottom: 8px; }
+  .creed p { margin: 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.9; letter-spacing: 0.5px; }
+
+  /* 底部 */
+  .foot { padding: 0 22px 22px; text-align: center; }
+  .foot a.site { font-size: 12.5px; color: var(--ink-3); text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 2px; }
+  .foot .save { display: block; margin-top: 14px; font-size: 13px; color: var(--brand-dark); font-weight: 700; text-decoration: none; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 42px;
+    transform: translate(-50%, 16px);
+    background: rgba(20, 50, 62, 0.92);
+    color: #fff;
+    font-size: 13.5px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    z-index: 9;
+  }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <header class="brand">
+      <img src="assets/logo-mark.png" alt="伟华毛绒玩具标志" width="96" height="96" />
+      <h1>伟华毛绒玩具</h1>
+      <div class="rule"></div>
+      <p>毛绒玩具打样定制 · 东莞茶山</p>
+    </header>
+
+    <section class="who">
+      <div class="name">王先生</div>
+      <div class="company">东莞市茶山伟华玩具商贸</div>
+      <div class="tags">
+        <span class="gold">30 年行业经验</span>
+        <span>25 年毛绒设计</span>
+        <span class="g">50 人自有工厂</span>
+      </div>
+    </section>
+
+    <section class="actions">
+      <a class="btn btn-primary" href="tel:15362096949">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.7 2.5 2.5 0 0 1 6.5 3z"/></svg>
+        拨打电话
+      </a>
+      <button class="btn btn-green" type="button" id="copyWechat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-6A3.5 3.5 0 0 0 3 6.5v6A2.5 2.5 0 0 0 5.5 15"/></svg>
+        复制微信号
+      </button>
+      <a class="btn btn-gold" href="https://uri.amap.com/search?keyword=%E4%B8%9C%E8%8E%9E%E5%B8%82%E8%8C%B6%E5%B1%B1%E4%BC%9F%E5%8D%8E%E7%8E%A9%E5%85%B7%E5%95%86%E8%B4%B8&callnative=1&src=weihua&coordinate=gaode" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        地图导航
+      </a>
+      <a class="btn btn-ghost" href="./index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/></svg>
+        查看工厂网站
+      </a>
+    </section>
+
+    <div class="qr">
+      <img src="assets/wechat-qr.jpg" alt="微信二维码，长按识别添加王先生" width="96" height="96" />
+      <div>
+        <b>微信扫码 / 长按识别</b>
+        <span>微信号 18925568891</span>
+        <span>加微信可直接发图问价</span>
+      </div>
+    </div>
+
+    <section class="rows">
+      <a class="row" href="tel:15362096949">
+        <i></i>
+        <span class="k">电话</span>
+        <span class="v">15362096949<small>王先生 · 微信同号</small></span>
+        <span class="go">拨打</span>
+      </a>
+      <a class="row" href="https://uri.amap.com/search?keyword=%E4%B8%9C%E8%8E%9E%E5%B8%82%E8%8C%B6%E5%B1%B1%E4%BC%9F%E5%8D%8E%E7%8E%A9%E5%85%B7%E5%95%86%E8%B4%B8&callnative=1&src=weihua&coordinate=gaode" target="_blank" rel="noopener">
+        <i class="gold"></i>
+        <span class="k">地址</span>
+        <span class="v">广东省东莞市茶山镇<br />南社村筋蒲路五巷三号之三<small>点此在地图中打开</small></span>
+        <span class="go">导航</span>
+      </a>
+      <div class="row" style="border-bottom:0">
+        <i class="g"></i>
+        <span class="k">服务</span>
+        <span class="v" style="font-weight:600;font-size:14px">毛绒玩具来图打样 / 来样复刻 / 贴牌代工<br />公仔、抱枕、抱睡玩偶、宠物玩具</span>
+      </div>
+    </section>
+
+    <div class="creed">
+      <b>五心缝制</b>
+      <p>用心 · 诚心 · 细心 · 耐心 · 爱心<br />父母放心、孩子开心</p>
+    </div>
+
+    <footer class="foot">
+      <a class="site" href="./index.html">weihua-toys.traesite.cn</a>
+      <a class="save" href="card.vcf" download="伟华毛绒玩具-王先生.vcf">保存到手机通讯录</a>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">已复制微信号 18925568891</div>
+  <script>
+    (function () {
+      var wechat = '18925568891';
+      var toast = document.getElementById('toast');
+      var timer;
+      function show(text) {
+        toast.textContent = text;
+        toast.classList.add('on');
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove('on'); }, 1900);
+      }
+      document.getElementById('copyWechat').addEventListener('click', function () {
+        function done() { show('已复制微信号 ' + wechat); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(wechat).then(done, function () { show('微信号：' + wechat); });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = wechat;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) { show('微信号：' + wechat); }
+          document.body.removeChild(ta);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
