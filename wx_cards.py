@@ -140,20 +140,21 @@ def promo():
     img = glow(img, (60, 1000), 360, AQUA, 40)
     d = ImageDraw.Draw(img)
 
-    # 顶部品牌行
-    paste_center(img, MARK, (118, 118), height=104)
+    # 顶部品牌行（与头像同结构：标志 / 品牌名 / 金色分隔线 / 说明行）
+    paste_center(img, MARK, (140, 152), height=150)
     d = ImageDraw.Draw(img)
-    draw_main_text(d, (196, 76), '伟华毛绒玩具', font(52), AQUA_D, tracking=2)
-    draw_main_text(d, (198, 142), 'WEIHUA PLUSH TOYS · 东莞茶山', font(24, False), INK3, tracking=3)
+    draw_main_text(d, (252, 94), '伟华毛绒玩具', font(54), AQUA_D, tracking=4)
+    d.rounded_rectangle([252, 172, 320, 178], radius=3, fill=GOLD)
+    draw_main_text(d, (252, 188), 'WEIHUA PLUSH TOYS · 东莞茶山', font(23, False), INK3, tracking=3)
 
     # 主标题
-    draw_main_text(d, (96, 268), '毛绒玩具', font(112), INK, tracking=4)
-    draw_main_text(d, (96, 400), '打样定制', font(112), AQUA_D, tracking=4)
-    d.rounded_rectangle([64, 392, 72, 512], radius=4, fill=GOLD)
-    draw_main_text(d, (130, 548), '从一张草图到批量出货，一个对接人跟到底', font(40, False), INK2, tracking=1)
+    draw_main_text(d, (96, 272), '毛绒玩具', font(112), INK, tracking=4)
+    draw_main_text(d, (96, 404), '打样定制', font(112), AQUA_D, tracking=4)
+    d.rounded_rectangle([64, 396, 72, 516], radius=4, fill=GOLD)
+    draw_main_text(d, (130, 552), '从一张草图到批量出货，一个对接人跟到底', font(40, False), INK2, tracking=1)
 
     # 三个能力标签
-    chips = [('30 年', '行业经验'), ('25 年', '毛绒设计'), ('50 人', '自有工厂')]
+    chips = [('30 年', '毛绒行业'), ('25 年', '毛绒设计'), ('50 人', '毛绒工厂')]
     x = 96
     for i, (big, small) in enumerate(chips):
         w = 250
@@ -165,7 +166,7 @@ def promo():
         x += w + 26
 
     # 服务 / 理念
-    draw_main_text(d, (96, 826), '来图打样 · 来样复刻 · 贴牌代工', font(38, False), INK2, tracking=1)
+    draw_main_text(d, (96, 830), '毛绒玩具来图打样 · 来样复刻 · 贴牌代工', font(34, False), INK2, tracking=1)
     draw_main_text(d, (96, 872), '五心缝制：用心 诚心 细心 耐心 爱心', font(30, False), GOLD_D, tracking=1)
 
     # 底部电话条
@@ -188,28 +189,29 @@ def namecard():
     img = rounded_card(img, [64, 64, W - 64, H - 64], 40, WHITE, shadow=True, blur=30, offset=14)
     d = ImageDraw.Draw(img)
 
-    paste_center(img, FULL, (W / 2, 262), width=420)
+    paste_center(img, MARK, (W / 2, 235), width=270)
     d = ImageDraw.Draw(img)
 
-    d.rounded_rectangle([W / 2 - 70, 452, W / 2 + 70, 458], radius=3, fill=GOLD)
+    d.rounded_rectangle([W / 2 - 34, 404, W / 2 + 34, 410], radius=3, fill=GOLD)
 
-    draw_main_text(d, (W / 2, 500), '东莞市茶山伟华玩具商贸', font(46), INK, tracking=2, anchor='ct')
-    draw_main_text(d, (W / 2, 570), '王先生', font(70), AQUA_D, tracking=6, anchor='ct')
-    draw_main_text(d, (W / 2, 668), '专业毛绒玩具打样定制 · 25 年设计经验', font(32, False), INK2, tracking=2, anchor='ct')
+    draw_main_text(d, (W / 2, 428), '伟华毛绒玩具', font(60), AQUA_D, tracking=4, anchor='ct')
+    draw_main_text(d, (W / 2, 548), '王先生', font(64), INK, tracking=6, anchor='ct')
+    draw_main_text(d, (W / 2, 652), '东莞市茶山伟华玩具商贸', font(26, False), INK3, tracking=3, anchor='ct')
+    draw_main_text(d, (W / 2, 700), '专业毛绒玩具打样定制 · 25 年设计经验', font(28, False), INK2, tracking=2, anchor='ct')
 
     # 信息行
     rows = [
-        ('电话', '15362096949', 42, AQUA),
-        ('微信', '18925568891', 42, AQUA),
-        ('服务', '来图打样 / 来样复刻 / 贴牌代工', 34, GREEN),
-        ('地址', '广东省东莞市茶山镇南社村筋蒲路五巷三号之三', 28, AQUA),
+        ('电话', '15362096949', 40, AQUA),
+        ('微信', '18925568891', 40, AQUA),
+        ('服务', '毛绒玩具来图打样 / 来样复刻 / 贴牌代工', 30, GREEN),
+        ('地址', '广东省东莞市茶山镇南社村筋蒲路五巷三号之三', 26, AQUA),
     ]
-    y = 758
+    y = 762
     for label, value, size, bar_color in rows:
-        d.rounded_rectangle([112, y + 10, 120, y + 68], radius=4, fill=bar_color)
-        draw_main_text(d, (142, y + 20), label, font(26, False), INK3, tracking=4)
-        draw_main_text(d, (236, y + 2), value, font(size), INK, tracking=0)
-        y += 104
+        d.rounded_rectangle([112, y + 8, 120, y + 60], radius=4, fill=bar_color)
+        draw_main_text(d, (142, y + 16), label, font(24, False), INK3, tracking=4)
+        draw_main_text(d, (234, y), value, font(size), INK, tracking=0)
+        y += 94
 
     # 底部理念条
     band = [112, H - 282, W - 112, H - 140]
