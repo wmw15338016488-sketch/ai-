@@ -58,13 +58,7 @@
   .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 18px; }
 
   .logo { display: flex; align-items: center; gap: 11px; }
-  .logo-mark {
-    width: 40px; height: 40px; border-radius: 13px;
-    background: linear-gradient(145deg, #f3b26a, #d9603b);
-    display: grid; place-items: center;
-    box-shadow: 0 8px 18px -8px rgba(217, 96, 59, 0.85);
-  }
-  .logo-mark svg { width: 24px; height: 24px; }
+  .logo-img { width: 44px; height: auto; }
   .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
   .logo-name { font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
   .logo-sub { font-size: 10.5px; color: var(--ink-3); letter-spacing: 0.1em; }
@@ -164,14 +158,6 @@
     border: 2px dashed rgba(217, 96, 59, 0.28);
     border-radius: 22px; pointer-events: none;
   }
-  .bear-wrap {
-    position: relative;
-    background: radial-gradient(circle at 50% 38%, #fff6ea, #f6e2cc);
-    border-radius: 22px;
-    display: grid; place-items: center;
-    padding: 14px 0 6px;
-  }
-  .bear-wrap svg { width: 74%; max-width: 290px; height: auto; }
   .float-badge {
     position: absolute;
     background: #fff;
@@ -190,6 +176,33 @@
     border-top: 1px dashed var(--line-strong); padding-top: 14px;
   }
   .visual-foot b { color: var(--brand-dark); }
+
+  .hero-photo {
+    border-radius: 20px; overflow: hidden;
+    background: #f7e8d6;
+    aspect-ratio: 1 / 1.1;
+  }
+  .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+
+  .figure {
+    margin: 0; border-radius: 18px; overflow: hidden;
+    background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+  }
+  .figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .figure figcaption {
+    padding: 11px 15px; font-size: 12.5px; color: var(--ink-3);
+    border-top: 1px solid var(--line); background: #fffdfa;
+  }
+  .case-grid { margin-top: 44px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 18px; align-items: start; }
+  .case-grid .figure img { height: auto; object-fit: contain; }
+  .case-specs { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .case-specs span {
+    font-size: 13px; color: var(--brand-dark); background: var(--brand-soft);
+    border: 1px solid rgba(217, 96, 59, 0.22); border-radius: 999px; padding: 7px 15px;
+  }
+  .factory-photo { grid-column: 1 / -1; }
+  .figure.wide { margin: 40px auto 0; max-width: 880px; }
+  .figure.wide img { height: auto; }
 
   /* ---------------- trust strip ---------------- */
   .trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fffdfa; }
@@ -391,6 +404,7 @@
     .cards, .cats { grid-template-columns: repeat(2, 1fr); }
     .hearts { grid-template-columns: repeat(3, 1fr); }
     .factory { grid-template-columns: 1fr; gap: 32px; }
+    .case-grid { grid-template-columns: 1fr; }
     .foot-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 760px) {
@@ -427,15 +441,7 @@
   <div class="wrap">
     <nav class="nav" id="nav">
       <a class="logo" href="#top">
-        <span class="logo-mark">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="8" cy="8.4" r="2.6" fill="#fff" opacity="0.95"/>
-            <circle cx="16" cy="8.4" r="2.6" fill="#fff" opacity="0.95"/>
-            <circle cx="5.2" cy="13" r="2.1" fill="#fff" opacity="0.85"/>
-            <circle cx="18.8" cy="13" r="2.1" fill="#fff" opacity="0.85"/>
-            <path d="M12 11.6c3.1 0 5.6 2.2 5.6 4.6 0 2.1-1.9 3.4-5.6 3.4s-5.6-1.3-5.6-3.4c0-2.4 2.5-4.6 5.6-4.6z" fill="#fff" opacity="0.95"/>
-          </svg>
-        </span>
+        <img class="logo-img" src="assets/logo.png" alt="伟华玩具标志" width="44" height="33" />
         <span class="logo-text">
           <span class="logo-name">伟华玩具</span>
           <span class="logo-sub">毛绒玩具定制工厂</span>
@@ -506,44 +512,8 @@
       <div class="visual reveal">
         <div class="visual-card">
           <span class="stitch"></span>
-          <div class="bear-wrap">
-            <svg viewBox="0 0 240 210" aria-label="毛绒小熊造型示意图" role="img">
-              <defs>
-                <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#f6c98d"/>
-                  <stop offset="1" stop-color="#e2a563"/>
-                </linearGradient>
-                <linearGradient id="fur2" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#fbd9ae"/>
-                  <stop offset="1" stop-color="#f0bd85"/>
-                </linearGradient>
-              </defs>
-              <!-- ears -->
-              <circle cx="72" cy="52" r="22" fill="url(#fur)"/>
-              <circle cx="168" cy="52" r="22" fill="url(#fur)"/>
-              <circle cx="72" cy="52" r="11" fill="#fbe3c8"/>
-              <circle cx="168" cy="52" r="11" fill="#fbe3c8"/>
-              <!-- head -->
-              <ellipse cx="120" cy="86" rx="62" ry="54" fill="url(#fur)"/>
-              <!-- muzzle -->
-              <ellipse cx="120" cy="104" rx="30" ry="24" fill="url(#fur2)"/>
-              <ellipse cx="120" cy="92" rx="8" ry="6" fill="#5b3a22"/>
-              <path d="M120 99v6M120 105c-2.4 3-7 3-8.6 0M120 105c2.4 3 7 3 8.6 0" stroke="#5b3a22" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-              <circle cx="96" cy="78" r="5" fill="#3d2716"/>
-              <circle cx="144" cy="78" r="5" fill="#3d2716"/>
-              <circle cx="97.6" cy="76.4" r="1.6" fill="#fff"/>
-              <circle cx="145.6" cy="76.4" r="1.6" fill="#fff"/>
-              <ellipse cx="86" cy="94" rx="8" ry="5" fill="#f19a8a" opacity="0.55"/>
-              <ellipse cx="154" cy="94" rx="8" ry="5" fill="#f19a8a" opacity="0.55"/>
-              <!-- body -->
-              <path d="M66 156c0-22 24-34 54-34s54 12 54 34-24 32-54 32-54-10-54-32z" fill="url(#fur)"/>
-              <ellipse cx="120" cy="150" rx="30" ry="24" fill="url(#fur2)"/>
-              <!-- heart -->
-              <path d="M120 146c4-7 14-6 14 2 0 7-9 12-14 17-5-5-14-10-14-17 0-8 10-9 14-2z" fill="#d9603b" opacity="0.92"/>
-              <!-- arms -->
-              <ellipse cx="70" cy="150" rx="15" ry="20" transform="rotate(-18 70 150)" fill="url(#fur)"/>
-              <ellipse cx="170" cy="150" rx="15" ry="20" transform="rotate(18 170 150)" fill="url(#fur)"/>
-            </svg>
+          <div class="hero-photo">
+            <img src="assets/hero-plush.jpg" alt="毛绒玩具样品：小狗扶手枕、小熊公仔与毛绒抱枕" width="1680" height="2240" />
           </div>
 
           <div class="float-badge fb-1">25 年<small>毛绒玩具设计</small></div>
@@ -725,6 +695,10 @@
         <p>品类不同，版型和工艺重点也不同，按你的目标市场来定方案。</p>
       </div>
 
+      <figure class="figure wide reveal">
+        <img src="assets/categories.jpg" alt="毛绒玩具品类：毛绒挂件、抱枕、公仔与毛绒帽" width="2240" height="1680" loading="lazy" />
+      </figure>
+
       <div class="cats">
         <div class="cat reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.6" cy="8" r="2.4"/><circle cx="15.4" cy="8" r="2.4"/><path d="M12 11.4c3.4 0 6 2.2 6 4.7 0 2-2.4 3.3-6 3.3s-6-1.3-6-3.3c0-2.5 2.6-4.7 6-4.7z"/></svg>
@@ -754,9 +728,44 @@
     </div>
   </section>
 
+  <!-- CASE -->
+  <section class="section" id="case">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">打样案例</span>
+        <h2>先画清结构，再动手做样</h2>
+        <p>每款在打样前都会出正视图、侧视图、俯视图、仰视图和底部结构，尺寸、面料、工艺双方确认后再开工，减少来回返工。</p>
+      </div>
+
+      <div class="case-grid">
+        <figure class="figure reveal">
+          <img src="assets/sampling-desk.jpg" alt="打样工作台：小狗造型设计稿、面料样卡与毛绒样品" width="2240" height="1680" loading="lazy" />
+          <figcaption>设计稿 → 面料选样 → 手工打样</figcaption>
+        </figure>
+        <figure class="figure reveal">
+          <img src="assets/case-handler-dog.png" alt="38cm 小狗造型扶手垫的三视图与底部结构打样沟通图" width="610" height="430" loading="lazy" />
+          <figcaption>38cm 小狗造型扶手垫 · 三视图与底部结构（打样沟通图）</figcaption>
+        </figure>
+      </div>
+
+      <div class="case-specs">
+        <span>总长 38cm</span>
+        <span>暖棕色短毛绒</span>
+        <span>底部防滑颗粒</span>
+        <span>黑色固定绑带 ×2</span>
+        <span>可试装调整</span>
+      </div>
+    </div>
+  </section>
+
   <!-- FACTORY -->
   <section class="section alt" id="factory">
     <div class="wrap factory">
+      <figure class="figure factory-photo reveal">
+        <img src="assets/workshop.jpg" alt="伟华玩具自有生产车间：缝纫机、面料与毛绒半成品" width="2240" height="1680" loading="lazy" />
+        <figcaption>自有车间：裁片、车缝、填充、手工、包装分工作业</figcaption>
+      </figure>
+
       <div class="reveal">
         <span class="eyebrow">工厂实力</span>
         <h2>自有工厂，设计和生产在同一条线上</h2>
@@ -872,15 +881,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="logo" href="#top">
-          <span class="logo-mark">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8.4" r="2.6" fill="#fff" opacity="0.95"/>
-              <circle cx="16" cy="8.4" r="2.6" fill="#fff" opacity="0.95"/>
-              <circle cx="5.2" cy="13" r="2.1" fill="#fff" opacity="0.85"/>
-              <circle cx="18.8" cy="13" r="2.1" fill="#fff" opacity="0.85"/>
-              <path d="M12 11.6c3.1 0 5.6 2.2 5.6 4.6 0 2.1-1.9 3.4-5.6 3.4s-5.6-1.3-5.6-3.4c0-2.4 2.5-4.6 5.6-4.6z" fill="#fff" opacity="0.95"/>
-            </svg>
-          </span>
+          <img class="logo-img" src="assets/logo.png" alt="伟华玩具标志" width="44" height="33" />
           <span class="logo-text">
             <span class="logo-name">伟华玩具</span>
             <span class="logo-sub">毛绒玩具定制工厂</span>
@@ -914,6 +915,7 @@
     <div class="foot-bottom">
       <span>© 2026 东莞市茶山伟华玩具商贸 · 保留所有权利</span>
       <span>毛绒玩具打样定制 · 东莞茶山</span>
+      <span>页面配图为示意素材</span>
     </div>
   </div>
 </footer>
