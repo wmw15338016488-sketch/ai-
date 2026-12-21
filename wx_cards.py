@@ -11,20 +11,21 @@ os.makedirs(OUT, exist_ok=True)
 F_BOLD = '/usr/share/fonts/opentype/noto-cjk-otf/NotoSansCJKsc-Bold.otf'
 F_REG = '/usr/share/fonts/opentype/noto-cjk-otf/NotoSansCJKsc-Regular.otf'
 
-# 深海蓝底 + 金 + 绿（补水，无红）
-DEEP_1 = (18, 72, 96)
-DEEP_2 = (8, 34, 48)
-CARD = (19, 63, 81)
+# 高贵紫底 + 金 + 绿（无红）
+DEEP_1 = (48, 30, 66)
+DEEP_2 = (20, 12, 30)
+CARD = (56, 36, 76)
 WHITE = (255, 255, 255)
-TXT = (243, 250, 252)
-TX2 = (172, 202, 214)
-TX3 = (136, 172, 186)
+TXT = (247, 243, 250)
+TX2 = (198, 182, 213)
+TX3 = (159, 142, 177)
 GOLD = (217, 178, 74)
 GOLD_L = (233, 203, 124)
-GREEN = (127, 201, 166)
+GREEN = (134, 198, 168)
 AQUA = (43, 127, 168)
-AQUA_L = (127, 196, 224)
-INK = (22, 50, 58)
+AQUA_L = (185, 164, 222)
+VIOLET = (124, 86, 186)
+INK = (26, 20, 38)
 
 
 def make_qr(data, target_px, color='#12303c'):
@@ -156,7 +157,7 @@ def avatar():
     W = H = 1080
     img = vgrad((W, H), DEEP_1, DEEP_2)
     img = glow(img, (900, 130), 380, GOLD, 22)
-    img = glow(img, (150, 950), 420, AQUA, 30)
+    img = glow(img, (150, 950), 420, VIOLET, 34)
     d = ImageDraw.Draw(img)
 
     d.rounded_rectangle([W / 2 - 60, 90, W / 2 + 60, 96], radius=3, fill=GOLD)
@@ -166,8 +167,8 @@ def avatar():
 
     draw_main_text(d, (W / 2, 645), '伟华毛绒玩具', font(96), TXT, tracking=6, anchor='ct')
     d.rounded_rectangle([W / 2 - 34, 815, W / 2 + 34, 821], radius=3, fill=GOLD)
-    draw_main_text(d, (W / 2, 845), '毛绒玩具打样定制', font(46, False), GREEN, tracking=4, anchor='ct')
-    draw_main_text(d, (W / 2, 925), '东莞茶山 · 50 人自有工厂', font(30, False), TX3, tracking=2, anchor='ct')
+    draw_main_text(d, (W / 2, 845), '毛绒玩具打样定制', font(46, False), GOLD_L, tracking=4, anchor='ct')
+    draw_main_text(d, (W / 2, 925), '东莞茶山 · 50 人自有工厂', font(30, False), TX2, tracking=2, anchor='ct')
 
     img.save(f'{OUT}/01-微信头像.png', optimize=True)
 
@@ -177,7 +178,7 @@ def promo():
     W = H = 1080
     img = vgrad((W, H), DEEP_1, DEEP_2)
     img = glow(img, (940, 120), 360, GOLD, 24)
-    img = glow(img, (90, 980), 400, AQUA, 28)
+    img = glow(img, (90, 980), 400, VIOLET, 32)
     d = ImageDraw.Draw(img)
 
     # 顶部品牌
@@ -223,7 +224,7 @@ def namecard():
     W, H = 1080, 1440
     img = vgrad((W, H), DEEP_1, DEEP_2)
     img = glow(img, (940, 150), 340, GOLD, 20)
-    img = glow(img, (110, 1290), 360, AQUA, 26)
+    img = glow(img, (110, 1290), 360, VIOLET, 30)
     img = soft_card(img, [64, 64, W - 64, H - 64], 40, CARD, blur=34, offset=16)
     img = tile(img, [64, 64, W - 64, H - 64], 40, (0, 0, 0, 0), (255, 255, 255, 26), 2)
     d = ImageDraw.Draw(img)
