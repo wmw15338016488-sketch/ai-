@@ -143,6 +143,7 @@ def avatar():
     draw_main_text(d, (W / 2, 672), '伟华毛绒玩具', font(100), AQUA_D, tracking=4, anchor='ct')
     d.rounded_rectangle([W / 2 - 34, 862, W / 2 + 34, 868], radius=3, fill=GOLD)
     draw_main_text(d, (W / 2, 892), '毛绒玩具打样定制', font(54, False), GREEN, tracking=4, anchor='ct')
+    draw_main_text(d, (W / 2, 972), '父母放心、孩子开心的毛绒玩具', font(30, False), INK3, tracking=2, anchor='ct')
 
     img.save(f'{OUT}/01-微信头像.png', optimize=True)
 
@@ -182,7 +183,7 @@ def promo():
 
     # 服务 / 理念
     draw_main_text(d, (96, 830), '毛绒玩具来图打样 · 来样复刻 · 贴牌代工', font(34, False), INK2, tracking=1)
-    draw_main_text(d, (96, 872), '五心缝制：用心 诚心 细心 耐心 爱心', font(30, False), GOLD_D, tracking=1)
+    draw_main_text(d, (96, 872), '五心缝制：毛绒玩具 用心 诚心 细心 耐心 爱心', font(30, False), GOLD_D, tracking=1)
 
     # 底部电话条
     bar = [96, 930, W - 96, 1018]
