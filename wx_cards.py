@@ -125,7 +125,7 @@ def avatar():
     paste_center(img, MARK, (W / 2, 410), width=500)
     d = ImageDraw.Draw(img)
 
-    draw_main_text(d, (W / 2, 672), '伟华玩具', font(112), AQUA_D, tracking=6, anchor='ct')
+    draw_main_text(d, (W / 2, 672), '伟华毛绒玩具', font(100), AQUA_D, tracking=4, anchor='ct')
     d.rounded_rectangle([W / 2 - 34, 862, W / 2 + 34, 868], radius=3, fill=GOLD)
     draw_main_text(d, (W / 2, 892), '毛绒玩具打样定制', font(54, False), GREEN, tracking=4, anchor='ct')
 
