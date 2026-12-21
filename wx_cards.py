@@ -234,7 +234,7 @@ def namecard():
     d.rounded_rectangle(band, radius=24, fill=(237, 246, 248))
     draw_main_text(d, (band[0] + 34, band[1] + 50), '五心缝制', font(30), GOLD_D, tracking=6)
     d.rounded_rectangle([band[0] + 36, band[1] + 102, band[0] + 92, band[1] + 108], radius=3, fill=GOLD)
-    draw_main_text(d, (band[0] + 34, band[1] + 128), '用心 诚心 细心 耐心 爱心', font(22, False), INK2, tracking=2)
+    draw_main_text(d, (band[0] + 34, band[1] + 128), '毛绒玩具 用心 诚心 细心 耐心 爱心', font(22, False), INK2, tracking=2)
     draw_main_text(d, (band[0] + 34, band[1] + 172), '父母放心、孩子开心', font(22, False), INK2, tracking=2)
 
     qbox = [668, 1056, W - 112, 1320]
