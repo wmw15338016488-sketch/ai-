@@ -139,6 +139,12 @@
     padding: 0 2px;
   }
   .hero-sub { margin: 20px 0 0; font-size: clamp(15px, 1.5vw, 17px); color: var(--ink-2); max-width: 33em; }
+  .hero-slogan {
+    margin: 18px 0 0; font-size: 14px; color: var(--brand-dark);
+    background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--brand);
+    border-radius: 10px; padding: 10px 14px; max-width: 33em;
+  }
+  .hero-slogan span { font-weight: 800; letter-spacing: 0.02em; }
   .hero-cta { margin-top: 30px; display: flex; gap: 13px; flex-wrap: wrap; }
   .hero-meta { margin: 16px 0 0; font-size: 13px; color: var(--ink-3); display: flex; gap: 18px; flex-wrap: wrap; }
   .hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
@@ -212,6 +218,22 @@
   .sec-head { max-width: 640px; }
   .sec-head p { margin: 14px 0 0; color: var(--ink-2); font-size: 15.5px; }
   .center { margin-left: auto; margin-right: auto; text-align: center; }
+
+  /* philosophy */
+  .philosophy { background: linear-gradient(180deg, #fffdfa, #fdf1e5); }
+  .hearts { margin-top: 46px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .heart-item {
+    background: #fff; border: 1px solid var(--line); border-radius: 18px;
+    padding: 24px 18px; text-align: center;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+  .heart-item:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .heart-word {
+    display: inline-block; font-size: 19px; font-weight: 850; letter-spacing: 0.06em;
+    color: var(--brand-dark); padding-bottom: 10px; margin-bottom: 10px;
+    border-bottom: 2px dashed rgba(217, 96, 59, 0.3);
+  }
+  .heart-item p { margin: 0; font-size: 13.5px; color: var(--ink-2); text-align: left; }
 
   /* services */
   .cards { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -367,6 +389,7 @@
     .visual { max-width: 460px; }
     .steps { grid-template-columns: repeat(2, 1fr); }
     .cards, .cats { grid-template-columns: repeat(2, 1fr); }
+    .hearts { grid-template-columns: repeat(3, 1fr); }
     .factory { grid-template-columns: 1fr; gap: 32px; }
     .foot-grid { grid-template-columns: 1fr 1fr; }
   }
@@ -377,6 +400,7 @@
     .hero { padding: 40px 0 56px; }
     .section { padding: 62px 0; }
     .cards, .cats, .steps { grid-template-columns: 1fr; }
+    .hearts { grid-template-columns: 1fr 1fr; }
     .trust-inner { grid-template-columns: 1fr 1fr; row-gap: 22px; }
     .trust-item:nth-child(2) { border-right: 0; }
     .float-badge { display: none; }
@@ -459,6 +483,10 @@
         <p class="hero-sub">
           本人专注毛绒玩具设计 25 年，自有 50 人玩具工厂。承接来图打样、来样复刻与 OEM / ODM 代工，
           从造型设计到量产出货，一个对接人跟到底。
+        </p>
+
+        <p class="hero-slogan">
+          五心缝制 · <span>用心 诚心 细心 耐心 爱心</span> —— 父母放心、孩子开心的毛绒玩具
         </p>
 
         <div class="hero-cta">
@@ -553,6 +581,40 @@
       </div>
     </div>
   </div>
+
+  <!-- PHILOSOPHY -->
+  <section class="section philosophy" id="philosophy">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">经营理念</span>
+        <h2>五心缝制</h2>
+        <p>用心、诚心、细心、耐心、爱心 —— 做出让父母放心、孩子开心的毛绒玩具。</p>
+      </div>
+
+      <div class="hearts">
+        <div class="heart-item reveal">
+          <span class="heart-word">用心</span>
+          <p>从选料到走线都按能交给自己孩子的标准来做。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">诚心</span>
+          <p>能做就说能做，做不到的工艺提前讲清楚，不拿样品糊弄。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">细心</span>
+          <p>眼睛、鼻子、缝合位置逐个对版，细节对了整体才像。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">耐心</span>
+          <p>一次不满意就改一次，陪你改到确认再量产。</p>
+        </div>
+        <div class="heart-item reveal">
+          <span class="heart-word">爱心</span>
+          <p>玩具最终是给孩子抱的，安全与手感永远排第一位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- SERVICES -->
   <section class="section" id="services">
@@ -727,12 +789,14 @@
         <div class="panel-title">工厂档案</div>
         <div class="spec">
           <div class="spec-row"><span>工厂名称</span><b>东莞市茶山伟华玩具商贸</b></div>
-          <div class="spec-row"><span>所在地</span><b>广东省东莞市茶山镇</b></div>
+          <div class="spec-row"><span>工厂地址</span><b>广东省东莞市茶山镇南社村筋蒲路五巷三号之三</b></div>
+          <div class="spec-row"><span>联系人</span><b>王铭卫</b></div>
           <div class="spec-row"><span>行业经验</span><b>30 年</b></div>
           <div class="spec-row"><span>设计经验</span><b>25 年（本人）</b></div>
           <div class="spec-row"><span>生产团队</span><b>50 人自有工厂</b></div>
           <div class="spec-row"><span>主营</span><b>毛绒玩具打样 · 定制 · 代工</b></div>
           <div class="spec-row"><span>联系电话</span><b>15362096949</b></div>
+          <div class="spec-row"><span>微信</span><b>18925568891</b></div>
         </div>
         <a class="btn btn-primary" href="tel:15362096949" style="width:100%;margin-top:22px">打电话直接沟通</a>
       </div>
@@ -770,7 +834,7 @@
         </details>
         <details class="reveal">
           <summary>工厂在哪里？可以来看厂吗？</summary>
-          <p>工厂在广东省东莞市茶山镇。欢迎到厂看样、看产线、看工艺，提前打个电话约时间，我们安排人对接。</p>
+          <p>工厂在广东省东莞市茶山镇南社村筋蒲路五巷三号之三。欢迎到厂看样、看产线、看工艺，提前打个电话约时间，我们安排人对接。</p>
         </details>
       </div>
     </div>
@@ -789,9 +853,9 @@
         </a>
 
         <div class="contact-meta">
-          <span>东莞市茶山伟华玩具商贸</span>
-          <span>广东省东莞市茶山镇</span>
-          <span>毛绒玩具打样 · 定制 · 代工</span>
+          <span>东莞市茶山伟华玩具商贸 · 联系人 王铭卫</span>
+          <span>电话 / 微信：15362096949 · 18925568891</span>
+          <span>地址：广东省东莞市茶山镇南社村筋蒲路五巷三号之三</span>
         </div>
 
         <div class="contact-actions">
@@ -838,8 +902,9 @@
       <div class="foot-col">
         <h4>联系方式</h4>
         <ul>
-          <li><a href="tel:15362096949">电话：15362096949</a></li>
-          <li><span>地址：广东省东莞市茶山镇</span></li>
+          <li><a href="tel:15362096949">电话：15362096949（王铭卫）</a></li>
+          <li><span>微信：18925568891</span></li>
+          <li><span>地址：广东省东莞市茶山镇南社村筋蒲路五巷三号之三</span></li>
           <li><a href="#process">合作流程</a></li>
           <li><a href="#faq">常见问题</a></li>
         </ul>
